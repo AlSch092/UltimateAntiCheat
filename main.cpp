@@ -299,7 +299,7 @@ void ExitThreadGracefully()
  * @details Can be used to prevent rogue threads from being created, or to initialize certain anti-cheat features
  *
  * @param pHandle handle to the current module
- * @param dwReason action that occured to trigger the callback
+ * @param dwReason action that occurred to trigger the callback
  * @param Reserved N/A, unused
  *
  * @return void
